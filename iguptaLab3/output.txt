@@ -1,0 +1,109 @@
+Roster is empty
+Inserting
+Size of roster: 1
+Inserting
+Size of roster: 2
+Inserting
+Size of roster: 3
+Inserting
+Size of roster: 4
+Printing the roster:
+3413623, Savannah Rider
+6184953, Israel Seay
+5206281, Maryam Whittaker
+4445543, Bruno Haddad
+Erasing: 3413623
+Erased: 
+Erasing: 5206281
+Erased: 
+Erasing: 6184953
+Erased: 
+Erasing: 4445543
+Erased: 
+Roster is empty
+Inserting
+Size of roster: 1
+Inserting
+Size of roster: 2
+Inserting
+Size of roster: 3
+Inserting
+Size of roster: 4
+Printing the roster:
+7080394, Annie Neely
+5160499, Maximus Santillan
+4980786, Asher Alston
+4445543, Bruno Haddad
+Error - Invalid data format
+Invalid operator character
+Duplicate ID
+Printing the roster:
+7080394, Annie Neely
+5160499, Maximus Santillan
+4980786, Asher Alston
+4445543, Bruno Haddad
+Erasing: 6184953
+ID not found
+Erasing: 1234567
+ID not found
+Erasing: 5206281
+ID not found
+Printing the roster:
+7080394, Annie Neely
+5160499, Maximus Santillan
+4980786, Asher Alston
+4445543, Bruno Haddad
+Inserting
+Size of roster: 5
+Inserting
+Size of roster: 6
+Inserting
+Size of roster: 7
+Inserting
+Size of roster: 8
+Inserting
+Size of roster: 9
+Inserting
+Size of roster: 10
+Inserting
+Size of roster: 11
+Inserting
+Size of roster: 12
+Inserting
+Size of roster: 13
+Inserting
+Size of roster: 14
+Inserting
+Size of roster: 15
+Inserting
+Size of roster: 16
+Inserting
+Size of roster: 17
+Inserting
+Size of roster: 18
+Inserting
+Size of roster: 19
+Inserting
+Size of roster: 20
+Inserting
+Size of roster: 21
+Inserting
+Size of roster: 22
+Inserting
+Size of roster: 23
+Inserting
+Size of roster: 24
+Inserting
+Size of roster: 25
+Inserting
+Size of roster: 26
+Inserting
+Size of roster: 27
+Inserting
+Size of roster: 28
+Inserting
+Size of roster: 29
+Inserting
+Size of roster: 30
+Roster is full
+Roster is full

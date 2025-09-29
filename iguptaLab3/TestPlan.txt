@@ -1,0 +1,45 @@
+Name: Ishika Gupta
+Email: igupta@scu.edu
+File: TestPlan.txt
+
+Positive Test Cases:
+
+1. Insertion
+Input: A 3413623 Savannah Rider
+Output: Successful insertion
+
+2. Deletion 
+Input: X 6184953
+Output: Successful deletion 
+
+3. Printing the roster 
+Input: L
+Output: Successful listing of the roster 
+
+Negative Test Cases:
+
+1. Invalid data format for insertion
+Input: A Israel Seay
+Output: Error - Invalid data format 
+
+2. Invalid operator character 
+Input: J 5206281 Maryam Whittaker
+Output: Error - invalid operator 
+
+3. Duplicate insertion of ID 
+Input: A 4445543 Bruno Haddad (twice)
+Output: Error - Duplicate ID  
+
+2. Deleting non-existent student 
+Input: X 1234567
+Output: Error - student not found 
+
+3. Inserting in a full roster 
+Input: A 7490441 Ace Mcgregor (31 times)
+Output: Error - Roster is full 
+
+Boundary Test Cases:
+
+1. Printing empty roster 
+Input: L 
+Output: Roster is empty 

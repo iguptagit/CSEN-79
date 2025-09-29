@@ -1,0 +1,54 @@
+Name: Ishika Gupta
+Email: igupta@scu.edu
+File: TestPlan.txt (Lab 4)
+
+Positive Test Cases:
+
+1. Insertion
+Input: A 3413623 Savannah Rider
+Output: Successful insertion
+
+2. Deletion 
+Input: X 6184953
+Output: Successful deletion 
+
+3. Printing the roster 
+Input: L
+Output: Successful listing of the roster 
+
+3. Inserting in a full roster (when size >= capacity)
+Input: A 7490441 Ace Mcgregor
+Output: Size >= Capacity. Increasing capacity. Inserted.
+
+Negative Test Cases:
+
+1. Invalid data format for insertion
+Input: A Israel Seay
+Output: Error - Invalid data format 
+
+2. Invalid operator character 
+Input: J 5206281 Maryam Whittaker
+Output: Error - invalid operator 
+
+3. Duplicate insertion of ID 
+Input: A 4445543 Bruno Haddad (twice)
+Output: Error - Duplicate ID  
+
+2. Deleting non-existent student 
+Input: X 1234567
+Output: Error - student not found 
+
+Boundary Test Cases:
+
+1. Printing empty roster 
+Input: L 
+Output: Roster is empty 
+
+================================================
+
+Analyzing efficiency, complexity, and flexibility:
+
+The time taken for this program to run was about 0.0012 seconds on average. 
+The efficiency when using pointers and dynamically allocating memory is much higher, as memory allocation is done to fit our needs, and storage does not get wasted. 
+Complexity with pointers does increase, as we also need to handle failure of new and the pointers must be handled carefully. 
+Flexibility is quite high as we can allocate and deallocate whenever we want, and have more control over the roster. 

@@ -1,0 +1,149 @@
+Roster is empty
+Calling insert function
+Inserting
+Size of roster: 1
+Calling insert function
+Inserting
+Size of roster: 2
+Calling insert function
+Inserting
+Size of roster: 3
+Calling insert function
+Inserting
+Size of roster: 4
+Printing the roster:
+3413623, Savannah Rider
+6184953, Israel Seay
+5206281, Maryam Whittaker
+4445543, Bruno Haddad
+Erasing: 3413623
+Removed ID 3413623
+Erasing: 5206281
+Removed ID 5206281
+Erasing: 6184953
+Removed ID 6184953
+Erasing: 4445543
+Removed ID 4445543
+Roster is empty
+Calling insert function
+Inserting
+Size of roster: 1
+Calling insert function
+Inserting
+Size of roster: 2
+Calling insert function
+Inserting
+Size of roster: 3
+Calling insert function
+Inserting
+Size of roster: 4
+Printing the roster:
+7080394, Annie Neely
+5160499, Maximus Santillan
+4980786, Asher Alston
+4445543, Bruno Haddad
+Error - Invalid data format
+Invalid operator character
+Calling insert function
+Duplicate ID
+Printing the roster:
+7080394, Annie Neely
+5160499, Maximus Santillan
+4980786, Asher Alston
+4445543, Bruno Haddad
+Erasing: 6184953
+ID: 6184953 not found
+Erasing: 1234567
+ID: 1234567 not found
+Erasing: 5206281
+ID: 5206281 not found
+Printing the roster:
+7080394, Annie Neely
+5160499, Maximus Santillan
+4980786, Asher Alston
+4445543, Bruno Haddad
+Calling insert function
+Inserting
+Size of roster: 5
+Calling insert function
+Inserting
+Size of roster: 6
+Calling insert function
+Inserting
+Size of roster: 7
+Calling insert function
+Inserting
+Size of roster: 8
+Calling insert function
+Inserting
+Size of roster: 9
+Calling insert function
+Inserting
+Size of roster: 10
+Calling insert function
+Inserting
+Size of roster: 11
+Calling insert function
+Inserting
+Size of roster: 12
+Calling insert function
+Inserting
+Size of roster: 13
+Calling insert function
+Inserting
+Size of roster: 14
+Calling insert function
+Inserting
+Size of roster: 15
+Calling insert function
+Inserting
+Size of roster: 16
+Calling insert function
+Inserting
+Size of roster: 17
+Calling insert function
+Inserting
+Size of roster: 18
+Calling insert function
+Inserting
+Size of roster: 19
+Calling insert function
+Inserting
+Size of roster: 20
+Calling insert function
+Inserting
+Size of roster: 21
+Calling insert function
+Inserting
+Size of roster: 22
+Calling insert function
+Inserting
+Size of roster: 23
+Calling insert function
+Inserting
+Size of roster: 24
+Calling insert function
+Inserting
+Size of roster: 25
+Calling insert function
+Inserting
+Size of roster: 26
+Calling insert function
+Inserting
+Size of roster: 27
+Calling insert function
+Inserting
+Size of roster: 28
+Calling insert function
+Inserting
+Size of roster: 29
+Calling insert function
+Inserting
+Size of roster: 30
+Calling insert function
+Inserting
+Size of roster: 31
+Calling insert function
+Inserting
+Size of roster: 32
+Time taken: 0.001158 seconds
